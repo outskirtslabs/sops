@@ -39,6 +39,7 @@
         devshell.overlays.default
         devenv.overlays.default
       ];
+      pname = "ol-sops";
       packages = {
         default = package;
         locker = pkgs: (package pkgs).locker;
