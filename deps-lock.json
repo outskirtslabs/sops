@@ -1,5 +1,12 @@
 {
-  "git": {},
+  "git": {
+    "outskirtslabs/bb-tasks/efccaf815b98872f1b7729646a07de2455b6e533": {
+      "common_dir": "https/github.com/outskirtslabs/bb-tasks",
+      "rev": "efccaf815b98872f1b7729646a07de2455b6e533",
+      "sha256": "0j9bdc8wsr2mjpnp7gb1n9hjh1wszi1xnk4ii487fdfpa3rnnrki",
+      "url": "https://github.com/outskirtslabs/bb-tasks"
+    }
+  },
   "maven": {
     "aero/aero/1.1.6/aero-1.1.6.jar": {
       "sha256": "f4b0a9272da50c8091c5529c9fe355c47234f1eeb95fe92296e2c23f787f3d22"
@@ -627,6 +634,12 @@
     },
     "org/clojure/clojure/1.12.5/clojure-1.12.5.pom": {
       "sha256": "278c51d977c1968493d8d4cb0c5c60e2cb2550d60485c3813cf161e56af68858"
+    },
+    "org/clojure/clojure/1.12.6/clojure-1.12.6.jar": {
+      "sha256": "21b578db389a8e74b286ce79c4a7f86ec641e26d88b12f18d69030916b0e18ca"
+    },
+    "org/clojure/clojure/1.12.6/clojure-1.12.6.pom": {
+      "sha256": "6b85dea75a09f1eb08c8cc18a1b3120a3fd048a6343757a1b6be979ab6f910cf"
     },
     "org/clojure/core.async/1.8.741/core.async-1.8.741.jar": {
       "sha256": "288489a4f0e580f43e1913cba842b32959ef01e2d1bc3a01db2e97c79c9c655a"
