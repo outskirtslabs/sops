@@ -55,6 +55,7 @@
             devenv.capsules.base
             devenv.capsules.clojure
           ];
+          clojure.jdk = jdk;
           packages = [
             self.packages.${pkgs.system}.locker
             pkgs.dumbpipe
